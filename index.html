@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wahyu ToDo List </title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <i class="fas fa-tasks header-icon"></i>
+                <h1>To Do List</h1>
+                <div class="stats">
+                    <span class="total-tasks"><i class="fas fa-list"></i> <span id="total">0</span></span>
+                    <span class="completed-tasks"><i class="fas fa-check-circle"></i> <span id="completed">0</span></span>
+                </div>
+            </div>
+        </header>
+
+        <main class="main">
+            <div class="input-section">
+                <div class="input-container">
+                    <input type="text" id="taskInput" placeholder="Masukkan tugas baru..." maxlength="100">
+                    <button id="addBtn" class="add-btn">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-list"></i> Semua
+                </button>
+                <button class="filter-btn" data-filter="pending">
+                    <i class="fas fa-clock"></i> Belum Selesai
+                </button>
+                <button class="filter-btn" data-filter="completed">
+                    <i class="fas fa-check"></i> Selesai
+                </button>
+            </div>
+
+            <div class="tasks-section">
+                <ul id="taskList" class="task-list"></ul>
+                <div id="emptyState" class="empty-state">
+                    <i class="fas fa-inbox"></i>
+                    <h3>No List</h3>
+                    <p>Add list to do!</p>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button id="clearCompleted" class="clear-btn">
+                    <i class="fas fa-trash"></i> Hapus Tugas Selesai
+                </button>
+                <button id="clearAll" class="clear-all-btn">
+                    <i class="fas fa-broom"></i> Hapus Semua
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
